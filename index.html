@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meat name="viewport" content="width=device-width, initial=scale-1.0">
+        <title> Modren Responsive Personal Portfolio Website Using HTML,CSS & JavaScript</title>
+       
+        <!--ICONSCOUT-->
+        <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+        
+        <!--GOOGLE FONTS-->
+         <link rel="preconnect" href="https://fonts.googleapis.com">
+         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+         
+         <!--custom css-->
+        <link rel="stylesheet" href="./index.css">
+    </head>
+    <body>
+
+        <!--NAVBARE-->
+        <nav>
+            <div class="container nav__container">
+                <a href="index.html">EGATOR</a>
+                <button class="nav__theme btn">
+                    <i class="uil uil-moon"></i>
+
+                </button>
+            </div>
+        </nav>
+
+     <!-- FLOATING NAV-->
+      <menu class="floating__nav">
+        <a href="#" class="active"><i class="uil uil-estate"></i></a>
+        <a href="#resume"><i class="uil uil-clipboard-alt"></i></a>
+        <a href="#projects"><i class="uil uil-suitcase"></i></a>
+        <a href="#fags"><i class="uil uil-question"></i></a>
+        <a href="#contact"><i class="uil uil-phone"></i></a>
+
+      </menu> 
+      
+      <!--Header-->
+      <header>
+        <div class="header__container">
+            <div class="header__image">
+                <img src="./assets/portrait.jpg" alt="Header Image">
+            </div>
+            <h5>Hi, I am Aarav</h5>
+            <h1>FullStack <span>Web Developer</span></h1>
+            <p>
+                The writing samples in this portfolio show how my critical thinking skills have evolved over the course of the program.
+            </p>
+            <div class="header__cta">
+                <a href="#projects" class="btn">My Projects</a>
+                <a href="#projects" class="btn primary">Hire me</a>
+            </div>
+
+            <menu class="header__socials">
+                <a href="https://github.com/egattor"><i class="uil uil-github-alt"></i></a>
+                <a href="https://facebook.com/egattor"><i class="uil uil-facebook"></i></a>
+                <a href="https://dribbble.com/egattor"><i class="uil uil-dribbble"></i></a>
+                <a href="https://linkedin.com/egattor"><i class="uil uil-linkedin"></i></a>
+            </menu>
+        </div>
+      </header>
+
+      <!--=======Resume========-->
+      <section id="resume">
+        <div class="container resume__container">
+            <div class="resume__left">
+                <h1>Why hire me?</h1>
+                <p>Because I'm a fast learner and highly motivated .</p>
+                <menu>
+                    <button class="btn primary experience__btn">Experience</button>
+                    <button class="btn education__btn">Education</button>
+                    <button class="btn skills__btn">Skills</button>
+                    <button class="btn about__btn">About me</button>
+                </menu>
+            </div>
+            <div class="resume__right">
+              
+            </div>
+        </div>
+      </section>
+
+      <!--========Projects======-->
+     <section class="projects" id="projects">
+        <h1>Recent Projects</h1>
+        <p>
+            A document that outlines the key details of a project, including its purpose, goals, and timeline.
+        </p>
+        <menu class="projects__categories">
+            <button class="btn active">All</button>
+            <button class="btn">Frontend</button>
+            <button class="btn">Backend</button>
+            <button class="btn">Fullstack</button>
+        </menu>
+        <div class="container projects__container">
+            <article class="projects">
+                <div class="projects__image">
+                    <img src="./assets/project1.jpg" alt="Project One">
+                </div>
+                <h5>Projects One Title (FullStack)</h5>
+                <p>
+                   The process of building and maintain both the front-end and back-end of an application.
+                </p>
+                <div class="projects__cta">
+                    <a href="https://dummyegator.com" class="btn primary" target="_blank"><i class="uil uil-link"></i></a>
+                    <a href="https://github.com/egattor" class="btn" target="_blank"><i class="uil uil-github-alt"></i></a>
+                </div>
+            </article>
+            <article class="projects">
+                <div class="projects__image">
+                    <img src="./assets/project2.jpg" alt="Project Two">
+                </div>
+                <h5>Projects Two Title (Frontend)</h5>
+                <p>
+                    Front-end development is the process of building components that interact with users.
+                    The Frontend aims at meeting user requirements and deliverying a positive user experience.
+                </p>
+                <div class="projects__cta">
+                    <a href="https://dummyegator.com" class="btn primary" target="_blank"><i class="uil uil-link"></i></a>
+                    <a href="https://github.com/egattor" class="btn" target="_blank"><i class="uil uil-github-alt"></i></a>
+                </div>
+            </article>
+            <article class="projects">
+                <div class="projects__image">
+                    <img src="./assets/project3.jpg" alt="Project Three">
+                </div>
+                <h5>Projects Three Title (Backend)</h5>
+                <p>
+                    The backend or server side of a website or applications is the part that processes request, stores data,
+                    and generates responses. 
+                </p>
+                <div class="projects__cta">
+                    <a href="https://dummyegator.com" class="btn primary" target="_blank"><i class="uil uil-link"></i></a>
+                    <a href="https://github.com/egattor" class="btn" target="_blank"><i class="uil uil-github-alt"></i></a>
+                </div>
+            </article>
+            <article class="projects"></article>
+                <div class="projects__image">
+                    <img src="./assets/project4.jpg" alt="Project Four">
+                </div>
+                <h5>Projects Four Title (House Brokerage)</h5>
+                <p>
+                    Purpose of this porject is to develop web application which act as mediator between house seeker and house 
+                    owners of city.
+                </p>
+                <div class="projects__cta">
+                    <a href="https://dummyegator.com" class="btn primary" target="_blank"><i class="uil uil-link"></i></a>
+                    <a href="https://github.com/egattor" class="btn" target="_blank"><i class="uil uil-github-alt"></i></a>
+                </div>
+            </article>
+            <article class="projects"></article>
+                <div class="projects__image">
+                    <img src="./assets/project5.jpg" alt="Project Five">
+                </div>
+                <h5>Projects Five Title (Tutor finder)</h5>
+                <p>
+                    It allows parents and student to find an eligible tutor online, scheduke classes, ask queries, 
+                    and much more.
+                </p>
+                <div class="projects__cta">
+                    <a href="https://dummyegator.com" class="btn primary" target="_blank"><i class="uil uil-link"></i></a>
+                    <a href="https://github.com/egattor" class="btn" target="_blank"><i class="uil uil-github-alt"></i></a>
+                </div>
+            </article>
+            <article class="projects"></article>
+            <div class="projects__image">
+                <img src="./assets/project6.jpg" alt="Project Six">
+            </div>
+            <h5>Projects Six Title (Admin panel)</h5>
+            <p>
+                Admin panels also know as admin dashboards are centeralized interfaces that allow adminstrators to manage,
+                monitor and contorl various aspect of a softwaer application.
+            </p>
+            <div class="projects__cta">
+                <a href="https://dummyegator.com" class="btn primary" target="_blank"><i class="uil uil-link"></i></a>
+                <a href="https://github.com/egattor" class="btn" target="_blank"><i class="uil uil-github-alt"></i></a>
+            </div>
+        </article>
+        </div>
+     </section>
+      <script src="./index.js"></script>
+</body>
+</html>
+
+
